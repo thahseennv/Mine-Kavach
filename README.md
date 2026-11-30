@@ -1,2 +1,32 @@
-# Mine-Kavach
-Fog-visibility safety system for mine vehicles using ESP32-S3, camera, sensor fusion, LoRa and a live dashboard (SIH 2026, in development).
+# MINE-KAVACH
+
+Fog-visibility safety system for mine vehicles, built for Smart India Hackathon 2026 (NMDC Limited problem statement).
+
+**Status:** In development
+
+## Overview
+
+Dense fog and dust in mines reduce visibility and increase the risk of vehicle accidents. MINE-KAVACH aims to give drivers and control rooms reliable awareness when visibility is poor.
+
+## Architecture
+
+- **Edge compute:** ESP32-S3
+- **Vision:** OV7670 camera interface
+- **Sensing:** sensor fusion across onboard sensors
+- **Communication:** LoRa as a fallback link
+- **Dashboard:** Flask backend with a Leaflet.js live map
+
+## Current progress
+
+- Camera interfacing in progress
+- Hardware and communication setup underway
+
+## Planned next
+
+- Complete camera and sensor integration
+- Test LoRa fallback communication
+- Finish the dashboard and connect live data
+
+## Team
+
+(Add team members here)
