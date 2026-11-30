@@ -18,8 +18,8 @@ Dense fog and dust in mines reduce visibility and increase the risk of vehicle a
 
 ## Current progress
 
-- Camera interfacing in progress
-- Hardware and communication setup underway
+- Core system is nearly complete, with most modules built and integrated
+- A few hardware components are not working reliably yet, and debugging is ongoing
 
 ## Planned next
 
