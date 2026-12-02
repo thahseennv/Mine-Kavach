@@ -29,4 +29,9 @@ Dense fog and dust in mines reduce visibility and increase the risk of vehicle a
 
 ## Team
 
-(Add team members here)
+1. Daksh Goyal
+2. Shivansh Prakash Srivastava
+3. Thahseen NV (GitHub: @thahseennv)
+5. Riya Kumari
+6. Saurav Kumar
+7. Bharat Kumar
